@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto Interdisciplinar | CEP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Projeto Interdisciplinar</h1>
+    <p>Física & Tecnociência | Robótica | Programação</p>
+    <nav>
+      <a href="#newton">Disco de Newton</a>
+      <a href="#piscina">Aquecimento da Piscina (CEP)</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Seção: Disco de Newton -->
+    <section id="newton" class="card">
+      <h2>Disco de Newton</h2>
+      <p class="description">
+        O Disco de Newton é um experimento clássico criado por Sir Isaac Newton para demonstrar a composição da luz branca. 
+        Ao girar o disco em alta velocidade, a percepção do olho humano funde as cores primárias e secundárias do espectro visível (Vermelho, Laranja, Amarelo, Verde, Azul, Anil e Violeta), resultando na cor branca (ou um tom acinzentado/esbranquiçado).
+      </p>
+
+      <h3>A Física por Trás do Fenômeno</h3>
+      <p>
+        Esse fenômeno ocorre devido à <strong>Persistência Retiniana</strong> (ou persistência da visão). Quando a luz incide sobre a retina, a imagem visualizada permanece gravada por cerca de 1/16 de segundo. Quando o disco gira em alta velocidade, o olho recebe todas as cores do espectro em um tempo menor que esse intervalo, e o cérebro processa todas as cores simultaneamente, misturando-as através da síntese aditiva de cores.
+      </p>
+
+      <!-- Simulador do Disco -->
+      <div class="simulation-container">
+        <h3>Simulação Interativa</h3>
+        <div class="canvas-wrapper">
+          <canvas id="newtonCanvas" width="250" height="250"></canvas>
+        </div>
+        
+        <div class="controls">
+          <label for="speedRange">Velocidade de Rotação (RPM):</label>
+          <input type="range" id="speedRange" min="0" max="100" value="0">
+          <div class="speed-indicator">Indicador: <span id="speedValue">0</span> RPM</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção: Projeto Piscina CEP -->
+    <section id="piscina" class="card">
+      <h2>Aquecimento da Piscina Olímpica - Colégio Estadual do Paraná (CEP)</h2>
+      <p class="description">
+        Projeto focado em eficiência energética e sustentabilidade para viabilizar o uso contínuo da piscina do CEP ao longo de todo o ano letivo.
+      </p>
+
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>Volume Aproximado</h3>
+          <p class="highlight">~ 1.250.000 Litros</p>
+          <p>Dimensões padrão de piscina olímpica (50m x 25m x 1m a 2m de profundidade média).</p>
+        </div>
+
+        <div class="info-box">
+          <h3>Estimativa de Custos</h3>
+          <p class="highlight">R$ 150.000 – R$ 220.000</p>
+          <p>Inclui coletores solares para grandes volumes, bombas de calor de alta eficiência, isolamento térmico e automação.</p>
+        </div>
+      </div>
+
+      <h3>Como será Realizado o Aquecimento?</h3>
+      <ul class="step-list">
+        <li><strong>Sistema Híbrido (Solar + Bomba de Calor):</strong> Coletores solares térmicos no telhado fazem o aquecimento primário nos dias ensolarados. Bombas de calor elétricas entram como suporte nos dias frios ou nublados.</li>
+        <li><strong>Capa Térmica e Isolamento:</strong> Para conter a perda de calor por evaporação à noite (responsável por até 70% do calor perdido).</li>
+        <li><strong>Automação & Robótica:</strong> Sensores controlados por microcontroladores monitoram a temperatura e acionam o fluxo das bombas de forma otimizada para reduzir o consumo de energia.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto Desenvolvido para apresentação das matérias de Física & Tecnociência, Robótica e Programação - CEP</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
